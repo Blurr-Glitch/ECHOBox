@@ -2,7 +2,7 @@
 
 ECHOBox is a website where students can send complaints and suggestions, and an admin can read them, reply, and mark them as done. We made it for our Data Structures and Algorithms class (CIT10333P) at UNO-R College of IT.
 
-**Made by:** [member 1], [member 2], [member 3]
+**Made by:*m Sean Asher Geal, James Farren, Khaira Geoganco
 
 The server is written in Java and the two pages are plain HTML. We wrote the data structures (arrays, linked lists, hash table, trees, heap, and so on) ourselves instead of using Java's built-in ones. You don't have to install anything except Java.
 
